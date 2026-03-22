@@ -1,0 +1,37 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="drop" x1="172" y1="84" x2="332" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#0369A1"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="132" y1="248" x2="378" y2="248" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#F97316"/>
+    </linearGradient>
+    <filter id="shadow" x="92" y="52" width="328" height="388" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="14"/>
+      <feGaussianBlur stdDeviation="14"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.02 0 0 0 0 0.35 0 0 0 0 0.5 0 0 0 0.18 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_1"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_1" result="shape"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#shadow)">
+    <path d="M256 94C256 94 156 202 156 274C156 343.036 211.964 399 281 399C350.036 399 406 343.036 406 274C406 202 306 94 306 94C292.724 78.392 269.276 78.392 256 94Z" fill="url(#drop)"/>
+    <path d="M253.334 137.333C253.334 137.333 188 222.456 188 269.48C188 320.569 229.431 362 280.52 362C331.608 362 373.04 320.569 373.04 269.48C373.04 222.456 307.706 137.333 307.706 137.333C299.031 126.979 281.999 126.979 273.324 137.333H253.334Z" fill="#E0F2FE" fill-opacity="0.96"/>
+  </g>
+
+  <path d="M167 302C205.462 280.819 240.323 274.209 274.67 283.031C307.801 291.541 332.014 308.009 373 304.5C335.241 330.322 302.603 341.42 266.832 336.504C229.615 331.388 200.413 309.388 167 302Z" fill="url(#wave)"/>
+  <path d="M175 311C204.659 302.023 231.975 302.763 261.414 314.349C288.249 324.913 309.428 330.325 341 326" stroke="#FFF7ED" stroke-width="13" stroke-linecap="round"/>
+
+  <circle cx="216" cy="223" r="22" fill="#F97316"/>
+  <circle cx="245" cy="189" r="14" fill="#FB923C"/>
+  <circle cx="267" cy="215" r="10" fill="#FDBA74"/>
+
+  <path d="M282 177C302.435 180.05 319.405 192.409 330.843 210.685" stroke="#0F766E" stroke-width="7" stroke-linecap="round"/>
+  <path d="M292 161C313.503 164.587 332.814 176.516 345.938 194.365" stroke="#16A34A" stroke-width="7" stroke-linecap="round"/>
+
+</svg>
