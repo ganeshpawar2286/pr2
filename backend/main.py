@@ -1,4 +1,5 @@
 from datetime import date as DateType, timedelta
+from pathlib import Path
 from typing import List, Optional
 
 from fastapi import Depends, FastAPI, HTTPException, Query
@@ -6,7 +7,10 @@ from fastapi.middleware.cors import CORSMiddleware
 from sqlmodel import Field, Session, SQLModel, select, create_engine
 
 
-DATABASE_URL = "sqlite:///dairy.db"
+BASE_DIR = Path(__file__).resolve().parent
+DATABASE_DIR = BASE_DIR / "databases"
+DATABASE_DIR.mkdir(parents=True, exist_ok=True)
+DATABASE_URL = f"sqlite:///{(DATABASE_DIR / 'dairy.db').as_posix()}"
 engine = create_engine(DATABASE_URL, connect_args={"check_same_thread": False})
 
 
